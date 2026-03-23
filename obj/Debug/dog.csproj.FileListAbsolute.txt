@@ -1,0 +1,7 @@
+C:\Users\valer\OneDrive\Documents\УП по программированию\ПР1\dog\dog\bin\Debug\dog.exe.config
+C:\Users\valer\OneDrive\Documents\УП по программированию\ПР1\dog\dog\bin\Debug\dog.exe
+C:\Users\valer\OneDrive\Documents\УП по программированию\ПР1\dog\dog\bin\Debug\dog.pdb
+C:\Users\valer\OneDrive\Documents\УП по программированию\ПР1\dog\dog\obj\Debug\dog.csproj.AssemblyReference.cache
+C:\Users\valer\OneDrive\Documents\УП по программированию\ПР1\dog\dog\obj\Debug\dog.csproj.CoreCompileInputs.cache
+C:\Users\valer\OneDrive\Documents\УП по программированию\ПР1\dog\dog\obj\Debug\dog.exe
+C:\Users\valer\OneDrive\Documents\УП по программированию\ПР1\dog\dog\obj\Debug\dog.pdb

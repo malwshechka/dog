@@ -26,6 +26,7 @@ namespace DogProject
                 Console.WriteLine($"Порода: {Breed}");
                 Console.WriteLine($"Возраст: {Age} лет");
                 Console.WriteLine("---------------------------");
+                Console.WriteLine("--------********---------");
             }
         }
 
